@@ -4,5 +4,7 @@ let movies ={
     actress:"shrinidhi"
 }
 
-export let star = "YASH"
-export  default movies
+
+export let star = "YASH"   //named export single 
+export  default movies      //default export only 1 
+
